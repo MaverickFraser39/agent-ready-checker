@@ -1,0 +1,18 @@
+# Is your site agent-ready? Checker by Wildcard
+
+> A free tool by Wildcard (https://trywildcard.ai) that scores any website from 0 to 100 on readiness for AI agents: AI-crawler access in robots.txt, llms.txt, sitemap, schema.org structured data, meta and Open Graph tags, semantic HTML, page weight, and whether an agent can find pricing and a next step.
+
+## What it checks
+
+- AI crawler access: robots.txt rules for GPTBot, OAI-SearchBot, ChatGPT-User, ClaudeBot, Claude-SearchBot, Claude-User, PerplexityBot, Perplexity-User, Google-Extended and Applebot-Extended.
+- Machine-readable signals: llms.txt, sitemap.xml, JSON-LD, canonical, title and meta description, Open Graph, page language.
+- Page structure and weight: semantic HTML and how much readable text is in the static HTML.
+- Agent-buyer journey: pricing discoverable, clear next step (sign up, demo, quote, contact), contact or support route.
+
+## Links
+
+- [Is your site agent-ready? Checker](https://maverickfraser39.github.io/agent-ready-checker/): free agent-readiness checker.
+
+- [Wildcard](https://trywildcard.ai/): technology to help businesses serve AI agents.
+- [We tested 70 B2B websites](https://trywildcard.ai/insights/we-tested-70-b2b-websites/): Wildcard research on where AI-agent buying breaks.
+- [Book Wildcard's audit](https://cal.com/maverick-fraser-n7por2/30min): 30-minute call.
